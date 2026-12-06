@@ -6,7 +6,7 @@ Greater Seattle Area
 ## Contact
 
 - Phone: +1 (425) 274-5308 (Mobile)
-- Email: timofei@dranik.dev
+- Email: [timofei@dranik.dev](mailto:timofei@dranik.dev)
 - LinkedIn: [www.linkedin.com/in/timofei-korostelev-2b27b6159](https://www.linkedin.com/in/timofei-korostelev-2b27b6159)
 - GitHub: [github.com/chudsaviet](https://github.com/chudsaviet)
 
@@ -19,15 +19,17 @@ Greater Seattle Area
 
 ## Description
 
-US citizen. Seattle area, on-site or hybrid.
+US citizen. Seattle area, fully remote, on-site or hybrid.
 
-Senior Software Engineer (L5) at Google Cloud until May 2026, building and running distributed systems for Google's GPU fleet. I have 15 years of software engineering experience, including large-scale distributed systems, virtual machine hypervisor level work, and data pipelines.
+ex-Senior Software Engineer (L5) at Google Cloud, building and running distributed systems for Google's GPU fleet. I have 15 years of software engineering experience, including large-scale distributed systems, virtual machine hypervisor level work, and data pipelines.
 
 On the Google Cloud GPU team, I designed and built a system that runs continuously in production, verifies hundreds of thousands of AI GPUs (Nvidia H100, H200 and B200) and found GPUs with silicon defects leading to silent data corruption. The system ran isolated across multiple Google cloud clusters, and ran computationally expensive tests on idle machines, with reserve capacity sized statistically to keep the cloud's SLA. I operated it, handled incidents and created extensive postmortems.
 
 Before that, I worked on GPU virtualization: I wrote a C++ hypervisor module that talked to the GPU over MMIO, protected the on-GPU SPI flash chip holding the firmware, and gave the Nvidia driver (which can be compromised in a guest OS) a controlled way to reach it. This module was fully developed, but never reached large scale production because Nvidia switched from running logic in the driver to on-GPU coprocessor (GSP).
 
 After Google, I'm building Filmtwin, a physically based simulation of film down to individual silver halide crystals, written in C++ with CUDA and OptiX.
+
+Other side projects over the years include local LLM serving benchmarking, low level (nostd) Rust, contribution to Rust Embassy, C/C++ embedded projects like microcontroller GPS-NTP server, tzdata synchronized physical clock, speaker design and automotive DSP tuning, parts design and 3D printing, etc...
 
 My strengths are strong physics education, GPU fleet automation in Python, systems programming in C/C++, working knowledge of Rust, and diagnosing problems that cross hardware, hypervisor, guest operating system and driver boundaries at cloud scale. I hold a Master's degree in Applied Mathematics and Physics from MIPT, specializing in Parallel Computing.
 
