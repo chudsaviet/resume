@@ -44,8 +44,6 @@ Designing and implementing Filmtwin, a physically based simulation of photograph
 
 Digging into modern AI.
 
-Preparing for post-COVID software interviews.
-
 ### Google - Senior Software Engineer, GPU systems, L5
 
 *May 2022 - May 2026 (4 years 1 month)*
