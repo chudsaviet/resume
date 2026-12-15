@@ -1,6 +1,7 @@
 # Timofei Korostelev
 
 Senior Software Engineer (L5), ex-Google, Cloud GPU team
+
 Greater Seattle Area
 
 ## Contact
